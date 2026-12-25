@@ -1,0 +1,71 @@
+{
+  "config": {
+    "seed": 20260501,
+    "baseline_keys": 500,
+    "write_rounds": 30,
+    "ops_per_round": 12,
+    "partition_start_round": 7,
+    "partition_end_round": 20,
+    "drop_rate_pct": 15,
+    "duplicate_rate_pct": 20,
+    "max_delay_rounds": 3,
+    "ntp_backward_jump_ms": 5000,
+    "merkle_depth": 8
+  },
+  "bandwidth_reduction_pct": 92.9614,
+  "bandwidth_savings_factor": 14.2073,
+  "full_state":   {
+    "mode": "full-state",
+    "converged": true,
+    "total_rounds": 40,
+    "rounds_to_converge_post_writes": 10,
+    "total_bytes_transferred": 9406944,
+    "messages_sent": 200,
+    "messages_delivered": 186,
+    "messages_dropped": 45,
+    "messages_duplicated": 37,
+    "messages_reordered": 113,
+    "merkle_anti_entropy_runs": 0,
+    "merkle_handshake_bytes": 0,
+    "merkle_keys_repaired": 0,
+    "ntp_skew_events_absorbed": 10,
+    "mv_conflict_keys_preserved": 5,
+    "orset_add_wins_verified": true,
+    "total_gcounter_sum": 2873,
+    "total_pncounter_sum": 14057,
+    "region_digests": {
+      "ap-northeast": "cbb6fff00afa8e75e7bda64ac3115aecc4a8b4ff408267ef16b2a3ed5633da1b",
+      "ap-southeast": "cbb6fff00afa8e75e7bda64ac3115aecc4a8b4ff408267ef16b2a3ed5633da1b",
+      "eu-west": "cbb6fff00afa8e75e7bda64ac3115aecc4a8b4ff408267ef16b2a3ed5633da1b",
+      "sa-east": "cbb6fff00afa8e75e7bda64ac3115aecc4a8b4ff408267ef16b2a3ed5633da1b",
+      "us-east": "cbb6fff00afa8e75e7bda64ac3115aecc4a8b4ff408267ef16b2a3ed5633da1b"
+    }
+  },
+  "delta_merkle":   {
+    "mode": "delta+merkle",
+    "converged": true,
+    "total_rounds": 37,
+    "rounds_to_converge_post_writes": 7,
+    "total_bytes_transferred": 662119,
+    "messages_sent": 223,
+    "messages_delivered": 213,
+    "messages_dropped": 48,
+    "messages_duplicated": 41,
+    "messages_reordered": 132,
+    "merkle_anti_entropy_runs": 25,
+    "merkle_handshake_bytes": 316964,
+    "merkle_keys_repaired": 885,
+    "ntp_skew_events_absorbed": 10,
+    "mv_conflict_keys_preserved": 4,
+    "orset_add_wins_verified": true,
+    "total_gcounter_sum": 2873,
+    "total_pncounter_sum": 14057,
+    "region_digests": {
+      "ap-northeast": "b25393c8ce784dee278a9b0479c41542216925c144245f1f60b54d4b2054ebfd",
+      "ap-southeast": "b25393c8ce784dee278a9b0479c41542216925c144245f1f60b54d4b2054ebfd",
+      "eu-west": "b25393c8ce784dee278a9b0479c41542216925c144245f1f60b54d4b2054ebfd",
+      "sa-east": "b25393c8ce784dee278a9b0479c41542216925c144245f1f60b54d4b2054ebfd",
+      "us-east": "b25393c8ce784dee278a9b0479c41542216925c144245f1f60b54d4b2054ebfd"
+    }
+  }
+}
